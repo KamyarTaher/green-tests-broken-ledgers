@@ -1,0 +1,16 @@
+{
+ "cursor": 0,
+ "balances": {
+  "acquirer": 4000000,
+  "fees": 0,
+  "payouts": 0,
+  "shop-1": 0,
+  "shop-2": 0,
+  "shop-3": 0,
+  "shop-4": 0,
+  "shop-5": 0
+ },
+ "pending": [],
+ "rejected": [],
+ "late": []
+}

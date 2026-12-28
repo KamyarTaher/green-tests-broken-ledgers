@@ -1,0 +1,16 @@
+{
+ "status": "closed",
+ "settled_to": 260,
+ "missing": [],
+ "late": [],
+ "balances": {
+  "acquirer": 2244740,
+  "fees": 24806,
+  "payouts": 1015646,
+  "shop-1": 85771,
+  "shop-2": 139554,
+  "shop-3": 123984,
+  "shop-4": 112298,
+  "shop-5": 253201
+ }
+}
